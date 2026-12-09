@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "host-literal-check"
+version = "0.1.0"
+description = "Compare offline interpretations of saved host strings."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["ipv4", "ipv6", "url", "security", "parser"]
+
+[project.scripts]
+host-literal-check = "host_literal_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/host-literal-check"
+Issues = "https://github.com/bde-labs/host-literal-check/issues"
